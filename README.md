@@ -66,6 +66,7 @@
 | [0682-baseball-game](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0682-baseball-game) |
 | [0713-subarray-product-less-than-k](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0724-find-pivot-index) |
+| [0739-daily-temperatures](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0739-daily-temperatures) |
 | [0896-monotonic-array](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0896-monotonic-array) |
 | [0976-largest-perimeter-triangle](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0976-largest-perimeter-triangle) |
 | [0977-squares-of-a-sorted-array](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0977-squares-of-a-sorted-array) |
@@ -129,6 +130,7 @@
 | [0042-trapping-rain-water](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0682-baseball-game) |
+| [0739-daily-temperatures](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/1021-remove-outermost-parentheses) |
 | [2390-removing-stars-from-a-string](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/2390-removing-stars-from-a-string) |
@@ -137,6 +139,7 @@
 | ------- |
 | [0042-trapping-rain-water](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0496-next-greater-element-i) |
+| [0739-daily-temperatures](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0739-daily-temperatures) |
 ## Greedy
 |  |
 | ------- |
