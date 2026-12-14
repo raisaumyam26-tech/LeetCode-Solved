@@ -131,6 +131,7 @@
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0042-trapping-rain-water) |
 | [0143-reorder-list](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0143-reorder-list) |
 | [0496-next-greater-element-i](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0496-next-greater-element-i) |
@@ -220,6 +221,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0014-longest-common-prefix) |
+| [0020-valid-parentheses](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0022-generate-parentheses) |
 | [0151-reverse-words-in-a-string](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0151-reverse-words-in-a-string) |
 | [0166-fraction-to-recurring-decimal](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0166-fraction-to-recurring-decimal) |
@@ -405,6 +407,7 @@
 ## Bracket Sequences
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0022-generate-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/1021-remove-outermost-parentheses) |
 <!---LeetCode Topics End-->
