@@ -117,6 +117,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0070-climbing-stairs) |
@@ -217,6 +218,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0014-longest-common-prefix) |
+| [0022-generate-parentheses](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0022-generate-parentheses) |
 | [0151-reverse-words-in-a-string](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0151-reverse-words-in-a-string) |
 | [0166-fraction-to-recurring-decimal](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0166-fraction-to-recurring-decimal) |
 | [0187-repeated-dna-sequences](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0187-repeated-dna-sequences) |
@@ -307,6 +309,7 @@
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0022-generate-parentheses) |
 | [0089-gray-code](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0089-gray-code) |
 ## Counting
 |  |
@@ -398,5 +401,6 @@
 ## Bracket Sequences
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0022-generate-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/1021-remove-outermost-parentheses) |
 <!---LeetCode Topics End-->
