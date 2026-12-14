@@ -72,6 +72,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0977-squares-of-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1019-next-greater-node-in-linked-list](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/1019-next-greater-node-in-linked-list) |
 | [1122-relative-sort-array](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/1122-relative-sort-array) |
 | [1207-unique-number-of-occurrences](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/1207-unique-number-of-occurrences) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
@@ -132,6 +133,7 @@
 | [0682-baseball-game](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0844-backspace-string-compare) |
+| [1019-next-greater-node-in-linked-list](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/1019-next-greater-node-in-linked-list) |
 | [1021-remove-outermost-parentheses](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/1021-remove-outermost-parentheses) |
 | [2390-removing-stars-from-a-string](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/2390-removing-stars-from-a-string) |
 ## Monotonic Stack
@@ -140,6 +142,7 @@
 | [0042-trapping-rain-water](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0739-daily-temperatures) |
+| [1019-next-greater-node-in-linked-list](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/1019-next-greater-node-in-linked-list) |
 ## Greedy
 |  |
 | ------- |
@@ -373,6 +376,7 @@
 | [0203-remove-linked-list-elements](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0876-middle-of-the-linked-list) |
+| [1019-next-greater-node-in-linked-list](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/1019-next-greater-node-in-linked-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
