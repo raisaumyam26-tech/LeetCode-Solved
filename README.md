@@ -200,6 +200,7 @@
 | [0205-isomorphic-strings](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0205-isomorphic-strings) |
 | [0219-contains-duplicate-ii](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0229-majority-element-ii) |
+| [0290-word-pattern](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0387-first-unique-character-in-a-string) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -227,6 +228,7 @@
 | [0166-fraction-to-recurring-decimal](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0166-fraction-to-recurring-decimal) |
 | [0187-repeated-dna-sequences](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0187-repeated-dna-sequences) |
 | [0205-isomorphic-strings](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0205-isomorphic-strings) |
+| [0290-word-pattern](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0387-first-unique-character-in-a-string) |
 | [0500-keyboard-row](https://github.com/raisaumyam26-tech/LeetCode-Solved/tree/master/0500-keyboard-row) |
